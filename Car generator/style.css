@@ -16,34 +16,50 @@ body {
 }
 
 #carImage {
-    height: 550px;
-    width: auto;
-    border-radius: 20px;
-    border-color: #ffffff;
-    border-style: solid;
-    box-shadow: 0 0 15px #ffffff;
+  width: 500px;
+  border: 8px solid transparent;
+  border-image: linear-gradient(45deg, rgb(17, 0, 255), rgb(0, 238, 255)) 1; /* Slices the gradient perfectly */
 }
 
 #btn {
-    width: 200px;
-    height: 45px;
-    font-family: "Sekuya";
-    border-radius: 10px;
-    border: 0px;
+  appearance: none;
+  background-color: #FFFFFF;
+  border-radius: 40em;
+  border-style: none;
+  box-shadow: #ADCFFF 0 -12px 6px inset;
+  box-sizing: border-box;
+  color: #000000;
+  cursor: pointer;
+  display: inline-block;
+  font-family: "Sekuya";
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -.24px;
+  margin: 0;
+  outline: none;
+  padding: 1rem 1.3rem;
+  quotes: auto;
+  text-align: center;
+  text-decoration: none;
+  transition: all .15s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
 }
 
 #btn:hover {
-    cursor: pointer;
-    box-shadow: 0 0 15px #ffffff;
-    box-sizing: auto;
-    transition: ease-in-out, 0.5s;
+  background-color: #00e1ff;
+  box-shadow: #0300b4 0 -6px 8px inset;
+  transform: scale(1.125);
 }
 
 #btn:active {
-    color: #ffffff;
-    background-color: black;
-    border: 3px;
-    border-color: #ffffff;
-    border-style: solid;
-    transition: none;
+  transform: scale(1.025);
+}
+
+@media (min-width: 768px) {
+  #btn {
+    font-size: 1.5rem;
+    padding: .75rem 2rem;
+  }
 }
