@@ -16,4 +16,5 @@ body {
 #btn:hover {
     border: 5px solid black;
     transition: ease-in-out 0.2s;
+    cursor: pointer;
 }

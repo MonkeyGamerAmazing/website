@@ -1,0 +1,23 @@
+body {
+    display: grid;
+    place-items: center;
+}
+
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+button {
+    height: 100px;
+    width: 400px;
+    font-weight: bold;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius: 50px;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    box-shadow: 1px 1px 5px black;
+}
