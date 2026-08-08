@@ -21,6 +21,9 @@ button {
     border: none;
 }
 
+button:hover {
+    cursor: pointer;
+}
 
 button:active {
     background-color: black;

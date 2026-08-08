@@ -23,4 +23,5 @@ button {
 
 button:hover {
     border-width: 3px;
+    cursor: pointer;
 }
