@@ -1,0 +1,32 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+}
+
+h1 {
+    font-family: "raleway", Arial, Helvetica, sans-serif;
+    font-size: 100px;
+    color: white;
+}
+
+button {
+    width: 150px;
+    height: 40px;
+    margin-top: 30px;
+    font-family: "raleway", Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    border-radius: 15px;
+    border: none;
+}
+
+
+button:active {
+    background-color: black;
+    color: white;
+    border: 3px;
+    border-style: solid;
+    border-color: white;
+    transition: ease-in-out, 0,5s;
+}

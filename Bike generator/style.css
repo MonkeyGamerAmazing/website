@@ -1,0 +1,26 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-family: "Outfit";
+}
+
+#bikeImage {
+    height: 400px;
+}
+
+button {
+    width: 150px;
+    height: 30px;
+    font-size: large;
+    font-family: "Outfit";
+    border-radius: 50px;
+    margin-top: 20px;
+}
+
+button:hover {
+    border-width: 3px;
+}
