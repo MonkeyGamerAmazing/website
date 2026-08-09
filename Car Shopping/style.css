@@ -1,0 +1,78 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family:"Titillium Web", sans-serif;
+}
+
+img {
+    height: 100px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+#items {
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid;
+    border-radius: 10px;
+    margin: 20px;
+    width: 25%;
+    height: 30%;
+    padding: 20px;
+    transition: ease-in-out 0.5s;
+}
+
+.item:hover {
+    margin: 50px;
+    padding: 50px;
+    transition: ease-in-out 0.5s;
+    font-size: 2rem;
+    img {
+        height: 175px;
+        transition: ease-in-out 0.5s;
+    }
+    .add-to-cart {
+    font-size: 2rem;
+    transition: ease-in-out 0.3s;
+    width: 200px;
+    }
+}
+
+.add-to-cart {
+    font-family:"Titillium Web", sans-serif;
+    font-style: bold;
+    color: white;
+    background-color: black;
+    border: none;
+    box-shadow: 5px 0px 10px rgb(97, 97, 97);
+    width: 150px;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.add-to-cart:hover {
+    border: 3px solid;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    transition: ease-in-out 0.2s;
+}
+
+#cart {
+    display: flex;
+    justify-content: center;
+    border: 3px solid;
+    border-radius: 10px;
+    width: 700px;
+    height: 500px;
+}
