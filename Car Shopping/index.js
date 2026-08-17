@@ -1,27 +1,29 @@
 let cart = [];
-const cartButton = document.querySelector("#addtocart");
+const cartButtons = document.querySelectorAll(".addtocart");
 
 function renderCart() {
-    document.getElementById("cart-items").innerHTML = "";
+    const cartItems = document.getElementById("cart-items");
+    cartItems.innerHTML = "";
     let totalPrice = 0;
     cart.forEach(function(item) {
         totalPrice += item.price * item.quantity;
-        document.createElement("li").innerHTML = item.carimage, item.carname, item.price, item.quantity;
-        document.getElementById("cart-items").appendChild();
+        const newList = document.createElement("li");
+        newList.innerHTML = `<img src="${item.img}" height="175"> ${item.name} - $${item.price} x ${item.quantity}`
+        cartItems.appendChild(newList)
     })
-    document.getElementById("pricetotal") = totalPrice;
+    document.getElementById("pricetotal").textContent = `Total: $${totalPrice}`;
 }
 
 function addToCart(event) {
     const button = event.target;
     const cardItem = button.closest(".item");
-    cardItem.querySelector(".carname").textcontent;
-    const priceText = cardItem.querySelector(".price").textcontent;
-    parseInt(priceText, 10);
-    cardItem.querySelector(".carimage").src;
+    const carname = cardItem.querySelector(".carname").textContent;
+    const priceText = cardItem.querySelector(".price").textContent;
+    const price = parseInt(priceText, 10);
+    const carimage = cardItem.querySelector(".carimage").src;
     const existingItem = cart.find(item => item.name === carname);
     if(existingItem) {
-        existingItem += 1;
+        existingItem.quantity += 1;
     } else {
         cart.push({
             name: carname,
@@ -33,6 +35,6 @@ function addToCart(event) {
     renderCart()
 }
 
-cartButton.forEach(function(button) {
+cartButtons.forEach(function(button) {
     button.addEventListener("click", addToCart)
 })

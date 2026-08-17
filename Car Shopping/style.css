@@ -48,7 +48,7 @@ img {
     }
 }
 
-.add-to-cart {
+.addtocart {
     font-family:"Titillium Web", sans-serif;
     font-style: bold;
     color: white;
@@ -60,7 +60,7 @@ img {
     font-size: 1rem;
 }
 
-.add-to-cart:hover {
+.addtocart:hover {
     border: 3px solid;
     background-color: white;
     color: black;
