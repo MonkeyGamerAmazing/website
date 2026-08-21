@@ -35,6 +35,11 @@ function addToCart(event) {
     renderCart()
 }
 
+function clearCart() {
+    cart = []
+    renderCart()
+}
+
 cartButtons.forEach(function(button) {
     button.addEventListener("click", addToCart)
 })
