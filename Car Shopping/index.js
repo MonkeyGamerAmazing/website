@@ -8,8 +8,19 @@ function renderCart() {
     cart.forEach(function(item) {
         totalPrice += item.price * item.quantity;
         const newList = document.createElement("li");
-        newList.innerHTML = `<img src="${item.img}" height="175"> ${item.name} - $${item.price} x ${item.quantity}`
+        newList.innerHTML = `<img src="${item.img}" height="175"> ${item.name} - $${item.price} x ${item.quantity} <button class="removeBtn">X</button>`
         cartItems.appendChild(newList)
+        const removeBtn = newList.querySelector(".removeBtn")
+        removeBtn.addEventListener("click", function () {
+            const existingItem = cart.find(cartItem => cartItem.name === item.name);
+            if (existingItem) {
+                existingItem.quantity -= 1;
+            } 
+            if(existingItem.quantity === 0) {
+                cart = cart.filter(cartItem => cartItem.name !== item.name);
+            }
+            renderCart();
+        })
     })
     document.getElementById("pricetotal").textContent = `Total: $${totalPrice}`;
 }

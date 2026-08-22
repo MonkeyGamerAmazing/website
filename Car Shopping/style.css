@@ -13,9 +13,10 @@ img {
 }
 
 #items {
-    display: flex;
-    flex-direction: row;
-    padding: 10px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-items: center;
+    margin-top: 0px;
 }
 
 .item {
@@ -26,26 +27,16 @@ img {
     border: 3px solid;
     border-radius: 10px;
     margin: 20px;
-    width: 25%;
-    height: 30%;
+    width: auto;
+    height: auto;
     padding: 20px;
     transition: ease-in-out 0.5s;
+    font-weight: bold;
 }
 .item:hover {
-    margin: 50px;
-    padding: 50px;
-    transition: ease-in-out 0.5s;
-    font-size: 2rem;
-    img {
-        height: 175px;
-        transition: ease-in-out 0.5s;
-    }
-    .addtocart {
-    font-size: 2rem;
-    transition: ease-in-out 0.3s;
-    width: 200px;
-    }
+    box-shadow: 5px 5px 5px black;
 }
+
 
 .addtocart {
     font-family:"Titillium Web", sans-serif;
@@ -107,3 +98,4 @@ li {
     cursor: pointer;
     transition: ease-in-out 0.2s;
 }
+
